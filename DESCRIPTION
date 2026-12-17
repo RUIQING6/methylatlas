@@ -1,0 +1,17 @@
+Package: methylatlas
+Title: Classify Selected Human CpG Sites from DNA Windows and Annotations
+Version: 1.0.0
+Author: BIO215 Methyl Atlas project team (AI-assisted)
+Maintainer: Ruiqing Liu <2756959129@qq.com>
+Description: Classifies eligible CpG sites with a fixed gradient-boosted tree
+    model trained on selected site labels from chromosomes 1 through 8.
+    Scoring requires the separately supplied local model file.
+    Computes multiscale sequence and genomic context features and returns
+    ordered binary calls or scores. No participant-level inference is supported.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports: digest, stats, stringi, xgboost (>= 1.7.9.1)
+RoxygenNote: 7.3.2
+URL: https://github.com/RUIQING6/methylatlas
+BugReports: https://github.com/RUIQING6/methylatlas/issues

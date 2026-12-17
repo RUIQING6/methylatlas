@@ -1,0 +1,6 @@
+^README\.Rmd$
+^README\.html$
+^\.gitignore$
+^\.git$
+^RELEASE\.md$
+^DATA_RIGHTS[.]md$

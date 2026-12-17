@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Renviron
+.Rproj.user
+*.Rcheck
+*.tar.gz
+README.html
+*.rds
+*.RDS
+train.csv
+test.csv
